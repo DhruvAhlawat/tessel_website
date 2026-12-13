@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tessel.datronapps.com/</loc></url>
-  <url><loc>https://tessel.datronapps.com/privacy.html</loc></url>
-  <url><loc>https://tessel.datronapps.com/terms.html</loc></url>
+  <url><loc>https://tessel.datronapps.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tessel.datronapps.com/search-photos.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tessel.datronapps.com/face-recognition-gallery.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tessel.datronapps.com/duplicate-photos.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tessel.datronapps.com/hide-photos.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tessel.datronapps.com/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://tessel.datronapps.com/terms.html</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>

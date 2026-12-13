@@ -1,12 +1,14 @@
-# Tessel Smart Gallery website
+# Tessel AI Gallery website
 
-Landing page, privacy policy and terms for Tessel Smart Gallery. Plain static HTML and CSS with two small scripts, no build step. Same setup as the Kitna site, so it can be hosted on GitHub Pages.
+Landing page, privacy policy and terms for Tessel AI Gallery. Plain static HTML and CSS with two small scripts, no build step. Same setup as the Kitna site, so it can be hosted on GitHub Pages.
 
 Live URL once deployed: https://tessel.datronapps.com/ (in `CNAME`).
 
 | Path | What it is |
 | --- | --- |
 | `index.html` | Landing page |
+| `search-photos.html`, `face-recognition-gallery.html`, `duplicate-photos.html`, `hide-photos.html` | Guides, one per thing people search for. Their steps quote the app, so update them when a screen changes. Pictures in `assets/guides/` come from `store/screenshots/`. |
+| `sitemap.xml` | Submitted to Google Search Console (dasoft573, property datronapps.com). Add new pages here. |
 | `privacy.html` | Privacy policy (use as the Play Store privacy URL) |
 | `terms.html` | Terms of use |
 | `404.html` | Not found page for GitHub Pages |
@@ -21,7 +23,8 @@ From the repo root: `python -m http.server 8792 --directory website`, then open 
 
 ## Before launch
 
-- The privacy policy describes exactly what `lib/core/analytics.dart` sends through Google Analytics for Firebase. Change both together.
+- The privacy policy describes exactly what `lib/core/analytics.dart` sends through Google Analytics for Firebase, and how `lib/core/ads.dart` shows ads. Change them together.
+- Publish the policy before the app version that adds ads (1.8.0).
 - In the Firebase console, set Google Analytics data retention to 14 months and leave Google signals off, as the policy says.
 - Play links use `com.datron.tessel` and 404 until the listing is public.
 - Support address is `support@datronapps.com`, the same as Kitna.
